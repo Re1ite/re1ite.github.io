@@ -1526,6 +1526,12 @@
           "meaning": "取得；获得",
           "ipa": "dɪˈraɪv",
           "collocation": "derive pleasure from reading"
+        },
+        {
+          "id": "derive-origin",
+          "pos": "v.",
+          "meaning": "源于",
+          "collocation": "derive from a local tradition"
         }
       ]
     },
@@ -1954,6 +1960,12 @@
           "meaning": "实质性的",
           "ipa": "səbˈstænʃəl",
           "collocation": "a substantial issue"
+        },
+        {
+          "id": "substantial-significant",
+          "pos": "adj.",
+          "meaning": "重大的",
+          "collocation": "a substantial change"
         }
       ]
     },
@@ -2621,6 +2633,12 @@
           "pos": "v.",
           "meaning": "归还",
           "collocation": "restore property to its owner"
+        },
+        {
+          "id": "restore-service",
+          "pos": "v.",
+          "meaning": "恢复",
+          "collocation": "restore power after an outage"
         }
       ]
     },
@@ -2656,6 +2674,12 @@
           "meaning": "赔偿",
           "ipa": "ˌkɒmpenˈseɪʃən",
           "collocation": "compensation for damages"
+        },
+        {
+          "id": "compensation-wages",
+          "pos": "n.",
+          "meaning": "工作报酬",
+          "collocation": "annual compensation"
         }
       ]
     },
