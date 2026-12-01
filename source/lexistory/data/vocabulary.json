@@ -1,0 +1,2756 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "id": "constraint",
+      "word": "constraint",
+      "category": "advanced",
+      "unit": null,
+      "senses": [
+        {
+          "id": "constraint-limit",
+          "pos": "n.",
+          "meaning": "限制条件"
+        }
+      ]
+    },
+    {
+      "id": "revision",
+      "word": "revision",
+      "category": "advanced",
+      "unit": null,
+      "senses": [
+        {
+          "id": "revision-change",
+          "pos": "n.",
+          "meaning": "修订"
+        }
+      ]
+    },
+    {
+      "id": "recall",
+      "word": "recall",
+      "category": "basic",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "recall-remember",
+          "pos": "v.",
+          "meaning": "回想"
+        }
+      ]
+    },
+    {
+      "id": "neutral",
+      "word": "neutral",
+      "category": "basic",
+      "unit": 3,
+      "senses": [
+        {
+          "id": "neutral-impartial",
+          "pos": "adj.",
+          "meaning": "中立的"
+        }
+      ]
+    },
+    {
+      "id": "omit",
+      "word": "omit",
+      "category": "basic",
+      "unit": 3,
+      "senses": [
+        {
+          "id": "omit-leaveout",
+          "pos": "v.",
+          "meaning": "略去"
+        }
+      ]
+    },
+    {
+      "id": "refine",
+      "word": "refine",
+      "category": "basic",
+      "unit": 3,
+      "senses": [
+        {
+          "id": "refine-improve",
+          "pos": "v.",
+          "meaning": "改进；完善"
+        }
+      ]
+    },
+    {
+      "id": "feasible",
+      "word": "feasible",
+      "category": "basic",
+      "unit": 4,
+      "senses": [
+        {
+          "id": "feasible-possible",
+          "pos": "adj.",
+          "meaning": "可行的",
+          "ipa": "ˈfiːzəbəl",
+          "collocation": "a feasible plan"
+        }
+      ]
+    },
+    {
+      "id": "register",
+      "word": "register",
+      "category": "basic",
+      "unit": 5,
+      "senses": [
+        {
+          "id": "register-list",
+          "pos": "n.",
+          "meaning": "登记册"
+        }
+      ]
+    },
+    {
+      "id": "inherit",
+      "word": "inherit",
+      "category": "basic",
+      "unit": 6,
+      "senses": [
+        {
+          "id": "inherit-receive",
+          "pos": "v.",
+          "meaning": "继承"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "word": "release",
+      "category": "basic",
+      "unit": 6,
+      "senses": [
+        {
+          "id": "release-letout",
+          "pos": "v.",
+          "meaning": "排放"
+        }
+      ]
+    },
+    {
+      "id": "clause",
+      "word": "clause",
+      "category": "basic",
+      "unit": 7,
+      "senses": [
+        {
+          "id": "clause-term",
+          "pos": "n.",
+          "meaning": "条款"
+        }
+      ]
+    },
+    {
+      "id": "barrier",
+      "word": "barrier",
+      "category": "basic",
+      "unit": 8,
+      "senses": [
+        {
+          "id": "barrier-block",
+          "pos": "n.",
+          "meaning": "屏障"
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "word": "launch",
+      "category": "basic",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "launch-start",
+          "pos": "v.",
+          "meaning": "推出"
+        }
+      ]
+    },
+    {
+      "id": "sample",
+      "word": "sample",
+      "category": "basic",
+      "unit": 13,
+      "senses": [
+        {
+          "id": "sample-example",
+          "pos": "n.",
+          "meaning": "样品"
+        }
+      ]
+    },
+    {
+      "id": "undermine",
+      "word": "undermine",
+      "category": "basic",
+      "unit": 14,
+      "senses": [
+        {
+          "id": "undermine-weaken",
+          "pos": "v.",
+          "meaning": "削弱",
+          "ipa": "ˌʌndəˈmaɪn",
+          "collocation": "undermine confidence"
+        }
+      ]
+    },
+    {
+      "id": "inspect",
+      "word": "inspect",
+      "category": "basic",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "inspect-examine",
+          "pos": "v.",
+          "meaning": "检查"
+        }
+      ]
+    },
+    {
+      "id": "consult",
+      "word": "consult",
+      "category": "basic",
+      "unit": 16,
+      "senses": [
+        {
+          "id": "consult-refer",
+          "pos": "v.",
+          "meaning": "查阅"
+        }
+      ]
+    },
+    {
+      "id": "instruction",
+      "word": "instruction",
+      "category": "basic",
+      "unit": 16,
+      "senses": [
+        {
+          "id": "instruction-direction",
+          "pos": "n.",
+          "meaning": "指示"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "word": "assign",
+      "category": "basic",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "assign-transfer",
+          "pos": "v.",
+          "meaning": "转让；让与"
+        }
+      ]
+    },
+    {
+      "id": "entitle",
+      "word": "entitle",
+      "category": "basic",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "entitle-right",
+          "pos": "v.",
+          "meaning": "授权"
+        }
+      ]
+    },
+    {
+      "id": "novel",
+      "word": "novel",
+      "category": "basic",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "novel-new",
+          "pos": "adj.",
+          "meaning": "新颖的",
+          "ipa": "ˈnɒvəl",
+          "collocation": "a novel approach"
+        },
+        {
+          "id": "novel-book",
+          "pos": "n.",
+          "meaning": "长篇小说",
+          "ipa": "ˈnɒvəl",
+          "collocation": "write a novel"
+        }
+      ]
+    },
+    {
+      "id": "resemble",
+      "word": "resemble",
+      "category": "basic",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "resemble-looklike",
+          "pos": "v.",
+          "meaning": "与……相似"
+        }
+      ]
+    },
+    {
+      "id": "conceal",
+      "word": "conceal",
+      "category": "basic",
+      "unit": 21,
+      "senses": [
+        {
+          "id": "conceal-hide",
+          "pos": "v.",
+          "meaning": "隐瞒"
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "word": "equipment",
+      "category": "basic",
+      "unit": 21,
+      "senses": [
+        {
+          "id": "equipment-gear",
+          "pos": "n.",
+          "meaning": "设备"
+        }
+      ]
+    },
+    {
+      "id": "intimate",
+      "word": "intimate",
+      "category": "basic",
+      "unit": 22,
+      "senses": [
+        {
+          "id": "intimate-private",
+          "pos": "adj.",
+          "meaning": "私密的",
+          "ipa": "ˈɪntɪmət",
+          "collocation": "intimate details"
+        },
+        {
+          "id": "intimate-close",
+          "pos": "adj.",
+          "meaning": "亲密的",
+          "ipa": "ˈɪntɪmət",
+          "collocation": "an intimate relationship"
+        },
+        {
+          "id": "intimate-suggest",
+          "pos": "v.",
+          "meaning": "暗示",
+          "ipa": "ˈɪntɪmeɪt",
+          "collocation": "intimate that something is wrong"
+        }
+      ]
+    },
+    {
+      "id": "boundary",
+      "word": "boundary",
+      "category": "basic",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "boundary-limit",
+          "pos": "n.",
+          "meaning": "边界"
+        }
+      ]
+    },
+    {
+      "id": "monitor",
+      "word": "monitor",
+      "category": "basic",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "monitor-watch",
+          "pos": "v.",
+          "meaning": "监测"
+        }
+      ]
+    },
+    {
+      "id": "convert",
+      "word": "convert",
+      "category": "basic",
+      "unit": 25,
+      "senses": [
+        {
+          "id": "convert-transform",
+          "pos": "v.",
+          "meaning": "改造；转换"
+        }
+      ]
+    },
+    {
+      "id": "distance",
+      "word": "distance",
+      "category": "basic",
+      "unit": 25,
+      "senses": [
+        {
+          "id": "distance-space",
+          "pos": "n.",
+          "meaning": "距离"
+        }
+      ]
+    },
+    {
+      "id": "interfere",
+      "word": "interfere",
+      "category": "basic",
+      "unit": 25,
+      "senses": [
+        {
+          "id": "interfere-intrude",
+          "pos": "v.",
+          "meaning": "干预"
+        }
+      ]
+    },
+    {
+      "id": "translate",
+      "word": "translate",
+      "category": "basic",
+      "unit": 25,
+      "senses": [
+        {
+          "id": "translate-convert",
+          "pos": "v.",
+          "meaning": "翻译"
+        }
+      ]
+    },
+    {
+      "id": "discrepancy",
+      "word": "discrepancy",
+      "category": "basic",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "discrepancy-gap",
+          "pos": "n.",
+          "meaning": "不一致之处",
+          "ipa": "dɪˈskrepənsi",
+          "collocation": "a discrepancy between two records"
+        }
+      ]
+    },
+    {
+      "id": "estate",
+      "word": "estate",
+      "category": "basic",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "estate-property",
+          "pos": "n.",
+          "meaning": "遗产；不动产"
+        }
+      ]
+    },
+    {
+      "id": "evacuate",
+      "word": "evacuate",
+      "category": "basic",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "evacuate-leave",
+          "pos": "v.",
+          "meaning": "疏散"
+        }
+      ]
+    },
+    {
+      "id": "retain",
+      "word": "retain",
+      "category": "basic",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "retain-keep",
+          "pos": "v.",
+          "meaning": "保留"
+        }
+      ]
+    },
+    {
+      "id": "criterion",
+      "word": "criterion",
+      "category": "basic",
+      "unit": 27,
+      "senses": [
+        {
+          "id": "criterion-standard",
+          "pos": "n.",
+          "meaning": "标准"
+        }
+      ]
+    },
+    {
+      "id": "expense",
+      "word": "expense",
+      "category": "basic",
+      "unit": 28,
+      "senses": [
+        {
+          "id": "expense-cost",
+          "pos": "n.",
+          "meaning": "开支"
+        }
+      ]
+    },
+    {
+      "id": "duplicate",
+      "word": "duplicate",
+      "category": "basic",
+      "unit": 29,
+      "senses": [
+        {
+          "id": "duplicate-copy",
+          "pos": "v.",
+          "meaning": "复制"
+        }
+      ]
+    },
+    {
+      "id": "isolate",
+      "word": "isolate",
+      "category": "basic",
+      "unit": 29,
+      "senses": [
+        {
+          "id": "isolate-separate",
+          "pos": "v.",
+          "meaning": "隔离"
+        }
+      ]
+    },
+    {
+      "id": "ownership",
+      "word": "ownership",
+      "category": "basic",
+      "unit": 29,
+      "senses": [
+        {
+          "id": "ownership-possession",
+          "pos": "n.",
+          "meaning": "所有权"
+        }
+      ]
+    },
+    {
+      "id": "protect",
+      "word": "protect",
+      "category": "basic",
+      "unit": 29,
+      "senses": [
+        {
+          "id": "protect-shield",
+          "pos": "v.",
+          "meaning": "保护"
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "word": "purpose",
+      "category": "basic",
+      "unit": 30,
+      "senses": [
+        {
+          "id": "purpose-aim",
+          "pos": "n.",
+          "meaning": "目的；目标"
+        }
+      ]
+    },
+    {
+      "id": "symbol",
+      "word": "symbol",
+      "category": "basic",
+      "unit": 30,
+      "senses": [
+        {
+          "id": "symbol-sign",
+          "pos": "n.",
+          "meaning": "符号"
+        }
+      ]
+    },
+    {
+      "id": "photograph",
+      "word": "photograph",
+      "category": "basic",
+      "unit": 31,
+      "senses": [
+        {
+          "id": "photograph-image",
+          "pos": "n.",
+          "meaning": "照片"
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "word": "record",
+      "category": "basic",
+      "unit": 31,
+      "senses": [
+        {
+          "id": "record-document",
+          "pos": "n.",
+          "meaning": "记录；文件"
+        },
+        {
+          "id": "record-note",
+          "pos": "v.",
+          "meaning": "记录"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "word": "visit",
+      "category": "basic",
+      "unit": 31,
+      "senses": [
+        {
+          "id": "visit-call",
+          "pos": "v.",
+          "meaning": "来访"
+        }
+      ]
+    },
+    {
+      "id": "will",
+      "word": "will",
+      "category": "basic",
+      "unit": 31,
+      "senses": [
+        {
+          "id": "will-testament",
+          "pos": "n.",
+          "meaning": "遗嘱"
+        }
+      ]
+    },
+    {
+      "id": "endorse",
+      "word": "endorse",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "endorse-support",
+          "pos": "v.",
+          "meaning": "公开支持"
+        }
+      ]
+    },
+    {
+      "id": "identify",
+      "word": "identify",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "identify-recognize",
+          "pos": "v.",
+          "meaning": "识别；确定"
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "word": "identity",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "identity-self",
+          "pos": "n.",
+          "meaning": "身份"
+        }
+      ]
+    },
+    {
+      "id": "maintain",
+      "word": "maintain",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "maintain-keep",
+          "pos": "v.",
+          "meaning": "维持"
+        }
+      ]
+    },
+    {
+      "id": "object",
+      "word": "object",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "object-goal",
+          "pos": "n.",
+          "meaning": "目的；目标",
+          "ipa": "ˈɒbdʒɪkt",
+          "collocation": "the object of the exercise"
+        },
+        {
+          "id": "object-oppose",
+          "pos": "v.",
+          "meaning": "反对",
+          "ipa": "əbˈdʒekt",
+          "collocation": "object to a proposal"
+        }
+      ]
+    },
+    {
+      "id": "objection",
+      "word": "objection",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "objection-protest",
+          "pos": "n.",
+          "meaning": "异议"
+        }
+      ]
+    },
+    {
+      "id": "objective",
+      "word": "objective",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "objective-goal",
+          "pos": "n.",
+          "meaning": "目标"
+        }
+      ]
+    },
+    {
+      "id": "obscure",
+      "word": "obscure",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "obscure-unclear",
+          "pos": "adj.",
+          "meaning": "不明的"
+        }
+      ]
+    },
+    {
+      "id": "observe",
+      "word": "observe",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "observe-notice",
+          "pos": "v.",
+          "meaning": "观察；注意到",
+          "ipa": "əbˈzɜːv",
+          "collocation": "observe a change",
+          "contrast": "observe 在规章语境中也可指遵守"
+        },
+        {
+          "id": "observe-obey",
+          "pos": "v.",
+          "meaning": "遵守",
+          "ipa": "əbˈzɜːv",
+          "collocation": "observe the rules"
+        }
+      ]
+    },
+    {
+      "id": "obtain",
+      "word": "obtain",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "obtain-get",
+          "pos": "v.",
+          "meaning": "获得"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "word": "safety",
+      "category": "required",
+      "unit": 1,
+      "senses": [
+        {
+          "id": "safety-protection",
+          "pos": "n.",
+          "meaning": "安全"
+        }
+      ]
+    },
+    {
+      "id": "absorb",
+      "word": "absorb",
+      "category": "required",
+      "unit": 2,
+      "senses": [
+        {
+          "id": "absorb-takeup",
+          "pos": "v.",
+          "meaning": "吸收"
+        }
+      ]
+    },
+    {
+      "id": "deduct",
+      "word": "deduct",
+      "category": "required",
+      "unit": 2,
+      "senses": [
+        {
+          "id": "deduct-subtract",
+          "pos": "v.",
+          "meaning": "扣除"
+        }
+      ]
+    },
+    {
+      "id": "access",
+      "word": "access",
+      "category": "required",
+      "unit": 3,
+      "senses": [
+        {
+          "id": "access-reach",
+          "pos": "v.",
+          "meaning": "查阅；获取"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "word": "challenge",
+      "category": "required",
+      "unit": 3,
+      "senses": [
+        {
+          "id": "challenge-question",
+          "pos": "v.",
+          "meaning": "质疑"
+        }
+      ]
+    },
+    {
+      "id": "define",
+      "word": "define",
+      "category": "required",
+      "unit": 3,
+      "senses": [
+        {
+          "id": "define-specify",
+          "pos": "v.",
+          "meaning": "界定"
+        }
+      ]
+    },
+    {
+      "id": "threaten",
+      "word": "threaten",
+      "category": "required",
+      "unit": 3,
+      "senses": [
+        {
+          "id": "threaten-endanger",
+          "pos": "v.",
+          "meaning": "威胁"
+        }
+      ]
+    },
+    {
+      "id": "abandon",
+      "word": "abandon",
+      "category": "required",
+      "unit": 4,
+      "senses": [
+        {
+          "id": "abandon-leave",
+          "pos": "v.",
+          "meaning": "遗弃"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "word": "data",
+      "category": "required",
+      "unit": 4,
+      "senses": [
+        {
+          "id": "data-information",
+          "pos": "n.",
+          "meaning": "数据"
+        }
+      ]
+    },
+    {
+      "id": "fabric",
+      "word": "fabric",
+      "category": "required",
+      "unit": 4,
+      "senses": [
+        {
+          "id": "fabric-cloth",
+          "pos": "n.",
+          "meaning": "面料"
+        }
+      ]
+    },
+    {
+      "id": "generalize",
+      "word": "generalize",
+      "category": "required",
+      "unit": 4,
+      "senses": [
+        {
+          "id": "generalize-extend",
+          "pos": "v.",
+          "meaning": "推广概括"
+        }
+      ],
+      "variants": [
+        "generalise"
+      ]
+    },
+    {
+      "id": "ignore",
+      "word": "ignore",
+      "category": "required",
+      "unit": 5,
+      "senses": [
+        {
+          "id": "ignore-disregard",
+          "pos": "v.",
+          "meaning": "忽略"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "word": "offer",
+      "category": "required",
+      "unit": 5,
+      "senses": [
+        {
+          "id": "offer-propose",
+          "pos": "v.",
+          "meaning": "主动提供"
+        }
+      ]
+    },
+    {
+      "id": "measure",
+      "word": "measure",
+      "category": "required",
+      "unit": 6,
+      "senses": [
+        {
+          "id": "measure-size",
+          "pos": "v.",
+          "meaning": "测量"
+        }
+      ]
+    },
+    {
+      "id": "opportunity",
+      "word": "opportunity",
+      "category": "required",
+      "unit": 6,
+      "senses": [
+        {
+          "id": "opportunity-chance",
+          "pos": "n.",
+          "meaning": "机会"
+        }
+      ]
+    },
+    {
+      "id": "pattern",
+      "word": "pattern",
+      "category": "required",
+      "unit": 6,
+      "senses": [
+        {
+          "id": "pattern-template",
+          "pos": "n.",
+          "meaning": "模式"
+        }
+      ]
+    },
+    {
+      "id": "secure",
+      "word": "secure",
+      "category": "required",
+      "unit": 6,
+      "senses": [
+        {
+          "id": "secure-obtain",
+          "pos": "v.",
+          "meaning": "设法取得",
+          "collocation": "secure a loan",
+          "contrast": "secure 作形容词时可指安全的"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "word": "technique",
+      "category": "required",
+      "unit": 7,
+      "senses": [
+        {
+          "id": "technique-method",
+          "pos": "n.",
+          "meaning": "技巧；技法"
+        }
+      ]
+    },
+    {
+      "id": "temporary",
+      "word": "temporary",
+      "category": "required",
+      "unit": 7,
+      "senses": [
+        {
+          "id": "temporary-shortterm",
+          "pos": "adj.",
+          "meaning": "临时的"
+        }
+      ]
+    },
+    {
+      "id": "testify",
+      "word": "testify",
+      "category": "required",
+      "unit": 7,
+      "senses": [
+        {
+          "id": "testify-witness",
+          "pos": "v.",
+          "meaning": "作证"
+        }
+      ]
+    },
+    {
+      "id": "trace",
+      "word": "trace",
+      "category": "required",
+      "unit": 7,
+      "senses": [
+        {
+          "id": "trace-mark",
+          "pos": "n.",
+          "meaning": "痕迹"
+        }
+      ]
+    },
+    {
+      "id": "vanish",
+      "word": "vanish",
+      "category": "required",
+      "unit": 7,
+      "senses": [
+        {
+          "id": "vanish-disappear",
+          "pos": "v.",
+          "meaning": "消失"
+        }
+      ]
+    },
+    {
+      "id": "allocate",
+      "word": "allocate",
+      "category": "required",
+      "unit": 8,
+      "senses": [
+        {
+          "id": "allocate-distribute",
+          "pos": "v.",
+          "meaning": "分配"
+        }
+      ]
+    },
+    {
+      "id": "alter",
+      "word": "alter",
+      "category": "required",
+      "unit": 8,
+      "senses": [
+        {
+          "id": "alter-change",
+          "pos": "v.",
+          "meaning": "改变"
+        }
+      ]
+    },
+    {
+      "id": "alternative",
+      "word": "alternative",
+      "category": "required",
+      "unit": 8,
+      "senses": [
+        {
+          "id": "alternative-option",
+          "pos": "n.",
+          "meaning": "备选方案"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "word": "compare",
+      "category": "required",
+      "unit": 8,
+      "senses": [
+        {
+          "id": "compare-contrast",
+          "pos": "v.",
+          "meaning": "比较"
+        }
+      ]
+    },
+    {
+      "id": "emphasize",
+      "word": "emphasize",
+      "category": "required",
+      "unit": 8,
+      "senses": [
+        {
+          "id": "emphasize-stress",
+          "pos": "v.",
+          "meaning": "强调"
+        }
+      ],
+      "variants": [
+        "emphasise"
+      ]
+    },
+    {
+      "id": "accompany",
+      "word": "accompany",
+      "category": "required",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "accompany-go",
+          "pos": "v.",
+          "meaning": "陪同"
+        }
+      ]
+    },
+    {
+      "id": "demand",
+      "word": "demand",
+      "category": "required",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "demand-insist",
+          "pos": "v.",
+          "meaning": "强烈要求"
+        }
+      ]
+    },
+    {
+      "id": "demonstrate",
+      "word": "demonstrate",
+      "category": "required",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "demonstrate-show",
+          "pos": "v.",
+          "meaning": "证明；展示"
+        }
+      ]
+    },
+    {
+      "id": "deposit",
+      "word": "deposit",
+      "category": "required",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "deposit-material",
+          "pos": "n.",
+          "meaning": "沉积物"
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "word": "emergency",
+      "category": "required",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "emergency-crisis",
+          "pos": "n.",
+          "meaning": "紧急情况"
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "word": "feedback",
+      "category": "required",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "feedback-response",
+          "pos": "n.",
+          "meaning": "反馈"
+        }
+      ]
+    },
+    {
+      "id": "hesitate",
+      "word": "hesitate",
+      "category": "required",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "hesitate-pause",
+          "pos": "v.",
+          "meaning": "犹豫"
+        }
+      ]
+    },
+    {
+      "id": "highlight",
+      "word": "highlight",
+      "category": "required",
+      "unit": 9,
+      "senses": [
+        {
+          "id": "highlight-best",
+          "pos": "n.",
+          "meaning": "亮点"
+        }
+      ]
+    },
+    {
+      "id": "claim",
+      "word": "claim",
+      "category": "required",
+      "unit": 10,
+      "senses": [
+        {
+          "id": "claim-demand",
+          "pos": "v.",
+          "meaning": "要求取得"
+        }
+      ]
+    },
+    {
+      "id": "guarantee",
+      "word": "guarantee",
+      "category": "required",
+      "unit": 10,
+      "senses": [
+        {
+          "id": "guarantee-promise",
+          "pos": "v.",
+          "meaning": "保证"
+        }
+      ]
+    },
+    {
+      "id": "include",
+      "word": "include",
+      "category": "required",
+      "unit": 10,
+      "senses": [
+        {
+          "id": "include-add",
+          "pos": "v.",
+          "meaning": "纳入"
+        }
+      ]
+    },
+    {
+      "id": "income",
+      "word": "income",
+      "category": "required",
+      "unit": 10,
+      "senses": [
+        {
+          "id": "income-earnings",
+          "pos": "n.",
+          "meaning": "收入"
+        }
+      ]
+    },
+    {
+      "id": "increase",
+      "word": "increase",
+      "category": "required",
+      "unit": 10,
+      "senses": [
+        {
+          "id": "increase-raise",
+          "pos": "v.",
+          "meaning": "增加"
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "word": "memory",
+      "category": "required",
+      "unit": 10,
+      "senses": [
+        {
+          "id": "memory-recollection",
+          "pos": "n.",
+          "meaning": "记忆"
+        }
+      ]
+    },
+    {
+      "id": "signal",
+      "word": "signal",
+      "category": "required",
+      "unit": 10,
+      "senses": [
+        {
+          "id": "signal-sign",
+          "pos": "n.",
+          "meaning": "信号"
+        }
+      ]
+    },
+    {
+      "id": "adapt",
+      "word": "adapt",
+      "category": "required",
+      "unit": 11,
+      "senses": [
+        {
+          "id": "adapt-fit",
+          "pos": "v.",
+          "meaning": "改编；使适合"
+        }
+      ]
+    },
+    {
+      "id": "adjust",
+      "word": "adjust",
+      "category": "required",
+      "unit": 11,
+      "senses": [
+        {
+          "id": "adjust-adapt",
+          "pos": "v.",
+          "meaning": "调整"
+        }
+      ]
+    },
+    {
+      "id": "formal",
+      "word": "formal",
+      "category": "required",
+      "unit": 11,
+      "senses": [
+        {
+          "id": "formal-official",
+          "pos": "adj.",
+          "meaning": "正式的"
+        }
+      ]
+    },
+    {
+      "id": "recover",
+      "word": "recover",
+      "category": "required",
+      "unit": 11,
+      "senses": [
+        {
+          "id": "recover-rebound",
+          "pos": "v.",
+          "meaning": "恢复"
+        }
+      ]
+    },
+    {
+      "id": "coincide",
+      "word": "coincide",
+      "category": "required",
+      "unit": 12,
+      "senses": [
+        {
+          "id": "coincide-overlap",
+          "pos": "v.",
+          "meaning": "同时发生"
+        }
+      ]
+    },
+    {
+      "id": "collapse",
+      "word": "collapse",
+      "category": "required",
+      "unit": 12,
+      "senses": [
+        {
+          "id": "collapse-fall",
+          "pos": "v.",
+          "meaning": "倒塌"
+        }
+      ]
+    },
+    {
+      "id": "collect",
+      "word": "collect",
+      "category": "required",
+      "unit": 12,
+      "senses": [
+        {
+          "id": "collect-gather",
+          "pos": "v.",
+          "meaning": "收集"
+        }
+      ]
+    },
+    {
+      "id": "combine",
+      "word": "combine",
+      "category": "required",
+      "unit": 12,
+      "senses": [
+        {
+          "id": "combine-join",
+          "pos": "v.",
+          "meaning": "组合"
+        }
+      ]
+    },
+    {
+      "id": "committee",
+      "word": "committee",
+      "category": "required",
+      "unit": 12,
+      "senses": [
+        {
+          "id": "committee-panel",
+          "pos": "n.",
+          "meaning": "委员会"
+        }
+      ]
+    },
+    {
+      "id": "determine",
+      "word": "determine",
+      "category": "required",
+      "unit": 12,
+      "senses": [
+        {
+          "id": "determine-decide",
+          "pos": "v.",
+          "meaning": "确定"
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "word": "policy",
+      "category": "required",
+      "unit": 12,
+      "senses": [
+        {
+          "id": "policy-rule",
+          "pos": "n.",
+          "meaning": "规定；政策"
+        }
+      ]
+    },
+    {
+      "id": "source",
+      "word": "source",
+      "category": "required",
+      "unit": 12,
+      "senses": [
+        {
+          "id": "source-origin",
+          "pos": "n.",
+          "meaning": "来源"
+        }
+      ]
+    },
+    {
+      "id": "derive",
+      "word": "derive",
+      "category": "required",
+      "unit": 13,
+      "senses": [
+        {
+          "id": "derive-infer",
+          "pos": "v.",
+          "meaning": "推导出",
+          "ipa": "dɪˈraɪv",
+          "collocation": "derive a conclusion from evidence"
+        },
+        {
+          "id": "derive-get",
+          "pos": "v.",
+          "meaning": "取得；获得",
+          "ipa": "dɪˈraɪv",
+          "collocation": "derive pleasure from reading"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "word": "design",
+      "category": "required",
+      "unit": 13,
+      "senses": [
+        {
+          "id": "design-plan",
+          "pos": "n.",
+          "meaning": "设计"
+        }
+      ]
+    },
+    {
+      "id": "impact",
+      "word": "impact",
+      "category": "required",
+      "unit": 13,
+      "senses": [
+        {
+          "id": "impact-effect",
+          "pos": "n.",
+          "meaning": "影响"
+        }
+      ]
+    },
+    {
+      "id": "improve",
+      "word": "improve",
+      "category": "required",
+      "unit": 13,
+      "senses": [
+        {
+          "id": "improve-enhance",
+          "pos": "v.",
+          "meaning": "提高"
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "word": "origin",
+      "category": "required",
+      "unit": 13,
+      "senses": [
+        {
+          "id": "origin-source",
+          "pos": "n.",
+          "meaning": "起源；来历"
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "word": "shelter",
+      "category": "required",
+      "unit": 13,
+      "senses": [
+        {
+          "id": "shelter-protect",
+          "pos": "v.",
+          "meaning": "庇护"
+        }
+      ]
+    },
+    {
+      "id": "accumulate",
+      "word": "accumulate",
+      "category": "required",
+      "unit": 14,
+      "senses": [
+        {
+          "id": "accumulate-build",
+          "pos": "v.",
+          "meaning": "累积"
+        }
+      ]
+    },
+    {
+      "id": "accuse",
+      "word": "accuse",
+      "category": "required",
+      "unit": 14,
+      "senses": [
+        {
+          "id": "accuse-charge",
+          "pos": "v.",
+          "meaning": "指控"
+        }
+      ]
+    },
+    {
+      "id": "acknowledge",
+      "word": "acknowledge",
+      "category": "required",
+      "unit": 14,
+      "senses": [
+        {
+          "id": "acknowledge-admit",
+          "pos": "v.",
+          "meaning": "承认"
+        }
+      ]
+    },
+    {
+      "id": "choose",
+      "word": "choose",
+      "category": "required",
+      "unit": 14,
+      "senses": [
+        {
+          "id": "choose-select",
+          "pos": "v.",
+          "meaning": "选择"
+        }
+      ]
+    },
+    {
+      "id": "recognize",
+      "word": "recognize",
+      "category": "required",
+      "unit": 14,
+      "senses": [
+        {
+          "id": "recognize-identify",
+          "pos": "v.",
+          "meaning": "辨认出；意识到"
+        }
+      ],
+      "variants": [
+        "recognise"
+      ]
+    },
+    {
+      "id": "verify",
+      "word": "verify",
+      "category": "required",
+      "unit": 14,
+      "senses": [
+        {
+          "id": "verify-check",
+          "pos": "v.",
+          "meaning": "核实"
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "word": "archive",
+      "category": "required",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "archive-records",
+          "pos": "n.",
+          "meaning": "档案库"
+        }
+      ]
+    },
+    {
+      "id": "consider",
+      "word": "consider",
+      "category": "required",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "consider-think",
+          "pos": "v.",
+          "meaning": "考虑"
+        }
+      ]
+    },
+    {
+      "id": "dispute",
+      "word": "dispute",
+      "category": "required",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "dispute-argument",
+          "pos": "n.",
+          "meaning": "争执"
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "word": "exclude",
+      "category": "required",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "exclude-omit",
+          "pos": "v.",
+          "meaning": "排除"
+        }
+      ]
+    },
+    {
+      "id": "locate",
+      "word": "locate",
+      "category": "required",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "locate-find",
+          "pos": "v.",
+          "meaning": "找到位置"
+        }
+      ]
+    },
+    {
+      "id": "present",
+      "word": "present",
+      "category": "required",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "present-show",
+          "pos": "v.",
+          "meaning": "展示"
+        }
+      ]
+    },
+    {
+      "id": "preserve",
+      "word": "preserve",
+      "category": "required",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "preserve-keep",
+          "pos": "v.",
+          "meaning": "保留；维护"
+        }
+      ]
+    },
+    {
+      "id": "prevent",
+      "word": "prevent",
+      "category": "required",
+      "unit": 15,
+      "senses": [
+        {
+          "id": "prevent-stop",
+          "pos": "v.",
+          "meaning": "阻止"
+        }
+      ]
+    },
+    {
+      "id": "confirm",
+      "word": "confirm",
+      "category": "required",
+      "unit": 16,
+      "senses": [
+        {
+          "id": "confirm-check",
+          "pos": "v.",
+          "meaning": "确认"
+        }
+      ]
+    },
+    {
+      "id": "establish",
+      "word": "establish",
+      "category": "required",
+      "unit": 16,
+      "senses": [
+        {
+          "id": "establish-prove",
+          "pos": "v.",
+          "meaning": "证实"
+        }
+      ]
+    },
+    {
+      "id": "estimate",
+      "word": "estimate",
+      "category": "required",
+      "unit": 16,
+      "senses": [
+        {
+          "id": "estimate-guess",
+          "pos": "v.",
+          "meaning": "估计"
+        }
+      ]
+    },
+    {
+      "id": "negotiate",
+      "word": "negotiate",
+      "category": "required",
+      "unit": 16,
+      "senses": [
+        {
+          "id": "negotiate-discuss",
+          "pos": "v.",
+          "meaning": "协商"
+        }
+      ]
+    },
+    {
+      "id": "output",
+      "word": "output",
+      "category": "required",
+      "unit": 16,
+      "senses": [
+        {
+          "id": "output-result",
+          "pos": "n.",
+          "meaning": "输出结果"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "word": "training",
+      "category": "required",
+      "unit": 16,
+      "senses": [
+        {
+          "id": "training-practice",
+          "pos": "n.",
+          "meaning": "培训"
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "word": "contract",
+      "category": "required",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "contract-agreement",
+          "pos": "n.",
+          "meaning": "合同"
+        }
+      ]
+    },
+    {
+      "id": "divert",
+      "word": "divert",
+      "category": "required",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "divert-redirect",
+          "pos": "v.",
+          "meaning": "使改道"
+        }
+      ]
+    },
+    {
+      "id": "divide",
+      "word": "divide",
+      "category": "required",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "divide-separate",
+          "pos": "v.",
+          "meaning": "分配；分开"
+        }
+      ]
+    },
+    {
+      "id": "document",
+      "word": "document",
+      "category": "required",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "document-paper",
+          "pos": "n.",
+          "meaning": "文件"
+        }
+      ]
+    },
+    {
+      "id": "remain",
+      "word": "remain",
+      "category": "required",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "remain-stay",
+          "pos": "v.",
+          "meaning": "留在原处"
+        }
+      ]
+    },
+    {
+      "id": "remove",
+      "word": "remove",
+      "category": "required",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "remove-takeaway",
+          "pos": "v.",
+          "meaning": "移走"
+        }
+      ]
+    },
+    {
+      "id": "substantial",
+      "word": "substantial",
+      "category": "required",
+      "unit": 17,
+      "senses": [
+        {
+          "id": "substantial-large",
+          "pos": "adj.",
+          "meaning": "大量的；可观的",
+          "ipa": "səbˈstænʃəl",
+          "collocation": "a substantial sum"
+        },
+        {
+          "id": "substantial-essential",
+          "pos": "adj.",
+          "meaning": "实质性的",
+          "ipa": "səbˈstænʃəl",
+          "collocation": "a substantial issue"
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "word": "approach",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "approach-near",
+          "pos": "v.",
+          "meaning": "接近"
+        }
+      ]
+    },
+    {
+      "id": "appropriate",
+      "word": "appropriate",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "appropriate-take",
+          "pos": "v.",
+          "meaning": "擅自据为己有",
+          "ipa": "əˈprəʊprieɪt",
+          "collocation": "appropriate someone else's work",
+          "contrast": "动词与形容词的词尾读音不同"
+        },
+        {
+          "id": "appropriate-suitable",
+          "pos": "adj.",
+          "meaning": "合适的",
+          "ipa": "əˈprəʊpriət",
+          "collocation": "an appropriate response"
+        }
+      ]
+    },
+    {
+      "id": "approve",
+      "word": "approve",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "approve-accept",
+          "pos": "v.",
+          "meaning": "批准"
+        }
+      ]
+    },
+    {
+      "id": "confront",
+      "word": "confront",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "confront-face",
+          "pos": "v.",
+          "meaning": "直面对质"
+        }
+      ]
+    },
+    {
+      "id": "distribute",
+      "word": "distribute",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "distribute-handout",
+          "pos": "v.",
+          "meaning": "分发"
+        }
+      ]
+    },
+    {
+      "id": "examine",
+      "word": "examine",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "examine-inspect",
+          "pos": "v.",
+          "meaning": "仔细检查"
+        }
+      ]
+    },
+    {
+      "id": "modify",
+      "word": "modify",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "modify-alter",
+          "pos": "v.",
+          "meaning": "修改"
+        }
+      ]
+    },
+    {
+      "id": "predict",
+      "word": "predict",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "predict-forecast",
+          "pos": "v.",
+          "meaning": "预测"
+        }
+      ]
+    },
+    {
+      "id": "reject",
+      "word": "reject",
+      "category": "required",
+      "unit": 18,
+      "senses": [
+        {
+          "id": "reject-refuse",
+          "pos": "v.",
+          "meaning": "拒绝；驳回"
+        }
+      ]
+    },
+    {
+      "id": "disclose",
+      "word": "disclose",
+      "category": "required",
+      "unit": 19,
+      "senses": [
+        {
+          "id": "disclose-reveal",
+          "pos": "v.",
+          "meaning": "公开；披露"
+        }
+      ]
+    },
+    {
+      "id": "discover",
+      "word": "discover",
+      "category": "required",
+      "unit": 19,
+      "senses": [
+        {
+          "id": "discover-find",
+          "pos": "v.",
+          "meaning": "发现"
+        }
+      ]
+    },
+    {
+      "id": "statement",
+      "word": "statement",
+      "category": "required",
+      "unit": 19,
+      "senses": [
+        {
+          "id": "statement-account",
+          "pos": "n.",
+          "meaning": "陈述"
+        }
+      ]
+    },
+    {
+      "id": "construct",
+      "word": "construct",
+      "category": "required",
+      "unit": 20,
+      "senses": [
+        {
+          "id": "construct-build",
+          "pos": "v.",
+          "meaning": "建造"
+        }
+      ]
+    },
+    {
+      "id": "distinguish",
+      "word": "distinguish",
+      "category": "required",
+      "unit": 20,
+      "senses": [
+        {
+          "id": "distinguish-tell",
+          "pos": "v.",
+          "meaning": "辨认出"
+        },
+        {
+          "id": "distinguish-separate",
+          "pos": "v.",
+          "meaning": "区分"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "word": "evidence",
+      "category": "required",
+      "unit": 20,
+      "senses": [
+        {
+          "id": "evidence-proof",
+          "pos": "n.",
+          "meaning": "证据"
+        }
+      ]
+    },
+    {
+      "id": "fulfill",
+      "word": "fulfill",
+      "category": "required",
+      "unit": 20,
+      "senses": [
+        {
+          "id": "fulfill-complete",
+          "pos": "v.",
+          "meaning": "履行",
+          "collocation": "fulfill a promise"
+        }
+      ],
+      "variants": [
+        "fulfil"
+      ]
+    },
+    {
+      "id": "transport",
+      "word": "transport",
+      "category": "required",
+      "unit": 20,
+      "senses": [
+        {
+          "id": "transport-carry",
+          "pos": "v.",
+          "meaning": "运输"
+        }
+      ]
+    },
+    {
+      "id": "compromise",
+      "word": "compromise",
+      "category": "required",
+      "unit": 21,
+      "senses": [
+        {
+          "id": "compromise-settle",
+          "pos": "v.",
+          "meaning": "达成妥协"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "word": "confess",
+      "category": "required",
+      "unit": 21,
+      "senses": [
+        {
+          "id": "confess-admit",
+          "pos": "v.",
+          "meaning": "坦承"
+        }
+      ]
+    },
+    {
+      "id": "reduce",
+      "word": "reduce",
+      "category": "required",
+      "unit": 21,
+      "senses": [
+        {
+          "id": "reduce-lower",
+          "pos": "v.",
+          "meaning": "减少"
+        }
+      ]
+    },
+    {
+      "id": "investigate",
+      "word": "investigate",
+      "category": "required",
+      "unit": 22,
+      "senses": [
+        {
+          "id": "investigate-inquire",
+          "pos": "v.",
+          "meaning": "调查"
+        }
+      ]
+    },
+    {
+      "id": "publish",
+      "word": "publish",
+      "category": "required",
+      "unit": 22,
+      "senses": [
+        {
+          "id": "publish-release",
+          "pos": "v.",
+          "meaning": "发布"
+        }
+      ]
+    },
+    {
+      "id": "volunteer",
+      "word": "volunteer",
+      "category": "required",
+      "unit": 22,
+      "senses": [
+        {
+          "id": "volunteer-offer",
+          "pos": "v.",
+          "meaning": "自愿提供"
+        }
+      ]
+    },
+    {
+      "id": "assess",
+      "word": "assess",
+      "category": "required",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "assess-evaluate",
+          "pos": "v.",
+          "meaning": "评估"
+        }
+      ]
+    },
+    {
+      "id": "assist",
+      "word": "assist",
+      "category": "required",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "assist-help",
+          "pos": "v.",
+          "meaning": "协助"
+        }
+      ]
+    },
+    {
+      "id": "assume",
+      "word": "assume",
+      "category": "required",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "assume-suppose",
+          "pos": "v.",
+          "meaning": "假定"
+        }
+      ]
+    },
+    {
+      "id": "contribution",
+      "word": "contribution",
+      "category": "required",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "contribution-part",
+          "pos": "n.",
+          "meaning": "贡献"
+        }
+      ]
+    },
+    {
+      "id": "expand",
+      "word": "expand",
+      "category": "required",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "expand-enlarge",
+          "pos": "v.",
+          "meaning": "扩充"
+        }
+      ]
+    },
+    {
+      "id": "proceed",
+      "word": "proceed",
+      "category": "required",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "proceed-continue",
+          "pos": "v.",
+          "meaning": "继续前进"
+        }
+      ]
+    },
+    {
+      "id": "replace",
+      "word": "replace",
+      "category": "required",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "replace-substitute",
+          "pos": "v.",
+          "meaning": "取代"
+        }
+      ]
+    },
+    {
+      "id": "request",
+      "word": "request",
+      "category": "required",
+      "unit": 23,
+      "senses": [
+        {
+          "id": "request-ask",
+          "pos": "v.",
+          "meaning": "请求"
+        }
+      ]
+    },
+    {
+      "id": "avoid",
+      "word": "avoid",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "avoid-prevent",
+          "pos": "v.",
+          "meaning": "避免"
+        }
+      ]
+    },
+    {
+      "id": "current",
+      "word": "current",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "current-flow",
+          "pos": "n.",
+          "meaning": "水流"
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "word": "review",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "review-examine",
+          "pos": "v.",
+          "meaning": "审查"
+        }
+      ]
+    },
+    {
+      "id": "revise",
+      "word": "revise",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "revise-change",
+          "pos": "v.",
+          "meaning": "修订"
+        }
+      ]
+    },
+    {
+      "id": "routine",
+      "word": "routine",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "routine-habit",
+          "pos": "n.",
+          "meaning": "惯例；常规"
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "word": "survey",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "survey-inspect",
+          "pos": "v.",
+          "meaning": "测绘；勘查"
+        }
+      ]
+    },
+    {
+      "id": "survive",
+      "word": "survive",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "survive-endure",
+          "pos": "v.",
+          "meaning": "挺过"
+        }
+      ]
+    },
+    {
+      "id": "suspend",
+      "word": "suspend",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "suspend-pause",
+          "pos": "v.",
+          "meaning": "暂停"
+        }
+      ]
+    },
+    {
+      "id": "suspicion",
+      "word": "suspicion",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "suspicion-doubt",
+          "pos": "n.",
+          "meaning": "怀疑"
+        }
+      ]
+    },
+    {
+      "id": "sustain",
+      "word": "sustain",
+      "category": "required",
+      "unit": 24,
+      "senses": [
+        {
+          "id": "sustain-maintain",
+          "pos": "v.",
+          "meaning": "维持"
+        }
+      ]
+    },
+    {
+      "id": "profit",
+      "word": "profit",
+      "category": "required",
+      "unit": 25,
+      "senses": [
+        {
+          "id": "profit-gain",
+          "pos": "n.",
+          "meaning": "利润"
+        }
+      ]
+    },
+    {
+      "id": "sufficient",
+      "word": "sufficient",
+      "category": "required",
+      "unit": 25,
+      "senses": [
+        {
+          "id": "sufficient-enough",
+          "pos": "adj.",
+          "meaning": "足够的",
+          "ipa": "səˈfɪʃənt",
+          "collocation": "sufficient evidence"
+        }
+      ]
+    },
+    {
+      "id": "attach",
+      "word": "attach",
+      "category": "required",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "attach-fasten",
+          "pos": "v.",
+          "meaning": "系住"
+        }
+      ]
+    },
+    {
+      "id": "attribute",
+      "word": "attribute",
+      "category": "required",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "attribute-ascribe",
+          "pos": "v.",
+          "meaning": "把……归因于",
+          "collocation": "attribute a result to a cause"
+        }
+      ]
+    },
+    {
+      "id": "expose",
+      "word": "expose",
+      "category": "required",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "expose-reveal",
+          "pos": "v.",
+          "meaning": "揭露"
+        }
+      ]
+    },
+    {
+      "id": "interpret",
+      "word": "interpret",
+      "category": "required",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "interpret-explain",
+          "pos": "v.",
+          "meaning": "解读"
+        }
+      ]
+    },
+    {
+      "id": "lose",
+      "word": "lose",
+      "category": "required",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "lose-misplace",
+          "pos": "v.",
+          "meaning": "丢失"
+        }
+      ]
+    },
+    {
+      "id": "restore",
+      "word": "restore",
+      "category": "required",
+      "unit": 26,
+      "senses": [
+        {
+          "id": "restore-repair",
+          "pos": "v.",
+          "meaning": "修复",
+          "ipa": "rɪˈstɔː",
+          "collocation": "restore an old building"
+        },
+        {
+          "id": "restore-return",
+          "pos": "v.",
+          "meaning": "归还",
+          "collocation": "restore property to its owner"
+        }
+      ]
+    },
+    {
+      "id": "availability",
+      "word": "availability",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "availability-readiness",
+          "pos": "n.",
+          "meaning": "可用性"
+        }
+      ]
+    },
+    {
+      "id": "compensation",
+      "word": "compensation",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "compensation-payment",
+          "pos": "n.",
+          "meaning": "补偿金",
+          "ipa": "ˌkɒmpenˈseɪʃən",
+          "collocation": "offer compensation"
+        },
+        {
+          "id": "compensation-reparation",
+          "pos": "n.",
+          "meaning": "赔偿",
+          "ipa": "ˌkɒmpenˈseɪʃən",
+          "collocation": "compensation for damages"
+        }
+      ]
+    },
+    {
+      "id": "concentration",
+      "word": "concentration",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "concentration-density",
+          "pos": "n.",
+          "meaning": "浓度"
+        }
+      ]
+    },
+    {
+      "id": "credibility",
+      "word": "credibility",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "credibility-trust",
+          "pos": "n.",
+          "meaning": "可信度"
+        }
+      ]
+    },
+    {
+      "id": "override",
+      "word": "override",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "override-replace",
+          "pos": "v.",
+          "meaning": "否决并替换"
+        }
+      ]
+    },
+    {
+      "id": "rationale",
+      "word": "rationale",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "rationale-reason",
+          "pos": "n.",
+          "meaning": "理由"
+        }
+      ]
+    },
+    {
+      "id": "reaction",
+      "word": "reaction",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "reaction-response",
+          "pos": "n.",
+          "meaning": "反应"
+        }
+      ]
+    },
+    {
+      "id": "relinquish",
+      "word": "relinquish",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "relinquish-giveup",
+          "pos": "v.",
+          "meaning": "放弃",
+          "ipa": "rɪˈlɪŋkwɪʃ",
+          "collocation": "relinquish control"
+        }
+      ]
+    },
+    {
+      "id": "transparency",
+      "word": "transparency",
+      "category": "unclassified",
+      "unit": null,
+      "senses": [
+        {
+          "id": "transparency-openness",
+          "pos": "n.",
+          "meaning": "透明度"
+        }
+      ]
+    }
+  ]
+}

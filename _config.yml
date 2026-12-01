@@ -8,6 +8,8 @@ url: https://re1ite.github.io
 permalink: :year/:month/:day/:title/
 new_post_name: :title.md
 theme: vivia
+skip_render:
+  - lexistory/**
 
 archive_generator:
   per_page: 0
