@@ -7,7 +7,7 @@ import {
 } from '../source/lexistory/engine.mjs';
 
 const data = (name) => JSON.parse(fs.readFileSync(new URL(`../source/lexistory/data/${name}.json`, import.meta.url)));
-const { words } = data('vocabulary');
+const { words, audit } = data('vocabulary');
 const { stories } = data('stories');
 const bank = makeBank(words);
 const target = 'observe-notice';
@@ -28,10 +28,15 @@ function finish(state, { id = target, kind = 'practice', answer = word, status }
 }
 
 test('public data and all authored stories validate without exposed answers', () => {
-  assert.ok(bank.words.length >= 190);
+  assert.equal(bank.words.length, audit.publicWords);
+  assert.equal(bank.bySense.size, audit.publicSenses);
+  assert.ok(bank.words.length >= 6500);
+  assert.ok(bank.words.every((entry) => entry.senses.length));
+  assert.equal(new Set(words.filter((item) => item.category === 'required').map((item) => item.unit)).size, 26);
+  assert.equal(new Set(words.filter((item) => item.category === 'basic').map((item) => item.unit)).size, 31);
   assert.ok(stories.length >= 6);
   const covered = new Set(stories.flatMap((story) => checkStory(story, bank)));
-  assert.equal(covered.size, bank.bySense.size);
+  assert.equal(covered.size, 218);
   assert.throws(() => checkStory({ ...lesson(), sections: ['observe [[observe-notice]]'] }, bank), /占位符/);
   assert.throws(() => checkStory(lesson(), bank, ['observe-obey']), /全部词义/);
 });

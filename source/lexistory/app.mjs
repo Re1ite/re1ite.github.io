@@ -1,5 +1,5 @@
 import {
-  VERSION, INTERVALS, CATEGORIES, STATUSES, SLOT, normalize, makeBank, mergeBank, checkStory, freshState, nextDay,
+  VERSION, INTERVALS, CATEGORIES, STATUSES, SLOT, normalize, makeBank, mergeBank, storySlots, checkStory, freshState, nextDay,
   dueQueue, taskFor, createLesson, planLesson, matchesAnswer, submit, complete, markReview, statistics, restoreState, importHistory,
 } from './engine.mjs';
 import { openStorage } from './store.mjs';
@@ -14,7 +14,7 @@ const steps = ['盲读', '对照精读', '拼写自测', '结果'];
 const outcomes = { correct: '正确', wrong: '错误', skipped: '跳过' };
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const pct = (numerator, denominator) => denominator ? `${Math.round(numerator / denominator * 1000) / 10}%` : '—';
-let base, builtIn, bank, state, storage, archived = null;
+let base, builtIn, builtInCoverage, bank, state, storage, archived = null;
 let vocabDebounce, spellingSave;
 
 function route() {
@@ -205,7 +205,7 @@ function vocabUnits() {
 }
 
 function vocabularyPage() {
-  return `<div class="ls-page">${pageHeading('词库', '按分类和 Unit 复习，也可以搜索英文或中文释义。')}<div class="ls-toolbar">
+  return `<div class="ls-page">${pageHeading('词库', '按分类和 Unit 复习，也可以搜索英文或中文释义。')}<p class="ls-meta">公开词库 ${base.length} 词，内置故事覆盖其中 ${builtInCoverage} 词。扩充词条的中文释义来自 <a href="https://github.com/skywind3000/ECDICT">ECDICT</a>。<a href="./data/ECDICT-LICENSE.txt">查看许可</a></p><div class="ls-toolbar">
     <input class="ls-control" type="search" id="ls-query" aria-label="搜索词库" placeholder="搜索英文或中文" value="${esc(listFilters.query)}">
     <select class="ls-control" id="ls-category" aria-label="词库分类">${option('', '全部分类', listFilters.category)}${Object.entries(CATEGORIES).map(([key, label]) => option(key, label, listFilters.category)).join('')}</select>
     <select class="ls-control" id="ls-unit" aria-label="Unit">${vocabUnits()}</select></div>
@@ -256,7 +256,7 @@ function settingsPage() {
   const backups = `<p>学习进度、本地导入的词库与故事保存在此浏览器。备份可以迁移到另一个浏览器或设备。</p>
     <div class="ls-actions">${button('导出 JSON 备份', 'export', true)}${button('下载词库 JSON 示例', 'bank-template')}</div>
     <div class="ls-grid ls-toolbar"><label class="ls-field">导入备份或历史进度<input class="ls-control" type="file" accept=".json,application/json" id="ls-import-progress"></label><label class="ls-field">导入本地词库<input class="ls-control" type="file" accept=".json,application/json" id="ls-import-bank"></label></div>
-    <p class="ls-note">当前共 ${bank.words.length} 个词条与 ${bank.bySense.size} 个词义。公开词库用于内置故事。词书的本地导入文件可能含 OCR 误差。</p>`;
+    <p class="ls-note">当前共 ${bank.words.length} 个词条与 ${bank.bySense.size} 个词义。内置故事覆盖 ${builtInCoverage} 个词，其他带释义的词可以加入故事生成任务。词书的本地导入文件可能含 OCR 误差。</p>`;
   return `<div class="ls-page">${pageHeading('统计与设置')}${statisticsPanel(statistics(state, bank))}<div class="ls-grid">${panels('学习设置', controls)}${panels('本地数据', backups)}</div>${panels('完整学习历史', historyList(2000))}</div>`;
 }
 
@@ -564,11 +564,12 @@ async function fetchData(path) {
 }
 
 try {
-  const [vocabulary, stories] = await Promise.all([fetchData('./data/vocabulary.json'), fetchData('./data/stories.json')]);
+  const [vocabulary, stories] = await Promise.all([fetchData('./data/vocabulary.json?v=2'), fetchData('./data/stories.json')]);
   base = vocabulary.words;
   builtIn = stories.stories;
   bank = makeBank(base);
   for (const story of builtIn) checkStory(story, bank);
+  builtInCoverage = new Set(builtIn.flatMap(storySlots).map((id) => bank.bySense.get(id).entry.id)).size;
   state = freshState();
   try {
     storage = await openStorage();
