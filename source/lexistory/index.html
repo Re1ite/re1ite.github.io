@@ -3,34 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="读一篇中文情境故事，练习考研英文词汇，并按完成的故事数安排复习。">
-  <title>LexiStory · 考研英语词汇</title>
-  <link rel="stylesheet" href="./lexistory.css?v=2">
-  <script type="module" src="./app.mjs?v=2"></script>
+  <meta name="robots" content="noindex">
+  <title>LexiStory · 私有学习区</title>
+  <style>
+    body { margin: 0; color: #202920; background: #f7f6f1; font: 1rem/1.7 system-ui, "Microsoft YaHei", sans-serif; }
+    main { max-width: 34rem; margin: 12vh auto 0; padding: 1.25rem; }
+    h1 { font: bold clamp(2.25rem, 7vw, 3.2rem)/1.15 Georgia, serif; }
+    a { color: #254c39; text-underline-offset: .2em; }
+    button { font: inherit; color: #254c39; border: 1px solid #254c39; border-radius: .35rem; background: transparent; cursor: pointer; padding: .35rem .65rem; }
+    [role="status"] { min-height: 1.7em; }
+  </style>
 </head>
-<body class="lexistory">
-  <a href="#main" class="ls-skip">跳到正文</a>
-  <header class="ls-top">
-    <a class="ls-brand" href="#dashboard" aria-label="LexiStory 学习概览"><span class="ls-logo" aria-hidden="true">L</span><span>LexiStory</span></a>
-    <span class="ls-top-label">考研英语情境词汇</span>
-    <a class="ls-home" href="../">Re1ite’s Blog</a>
-  </header>
-  <div class="ls-shell">
-    <aside class="ls-sidebar">
-      <nav class="ls-nav" aria-label="学习导航">
-        <a href="#dashboard" data-view="dashboard">学习概览</a>
-        <a href="#stories" data-view="stories">情境故事</a>
-        <a href="#review" data-view="review">间隔复习</a>
-        <a href="#vocabulary" data-view="vocabulary">词库</a>
-        <a href="#settings" data-view="settings">统计与设置</a>
-      </nav>
-      <p id="ls-side-day" class="ls-side-day"></p>
-    </aside>
-    <main id="main" tabindex="-1" class="ls-main">
-      <p id="ls-notice" role="status" class="ls-notice" hidden></p>
-      <div id="ls-view" aria-busy="true"><p class="ls-muted">正在加载 LexiStory…</p></div>
-      <noscript><p>LexiStory 需要 JavaScript 才能阅读、拼写和保存进度。</p></noscript>
-    </main>
-  </div>
+<body>
+  <main>
+    <a href="/">返回 Re1ite’s Blog</a>
+    <h1>LexiStory</h1>
+    <p>学习区已迁到私有站点。请使用你的 ChatGPT 账号进入。</p>
+    <p><a href="https://re1ite-lexistory.waxycornbread64.chatgpt.site">进入私有学习区</a></p>
+    <h2>带上旧学习进度</h2>
+    <p>如果你在此浏览器学过，先导出旧进度，再从私有学习区的「统计与设置」导入。备份由当前浏览器本地生成。</p>
+    <button type="button" id="export">导出旧进度</button>
+    <p id="result" role="status"></p>
+  </main>
+  <script>
+    async function readProgress() {
+      const db = await new Promise((resolve, reject) => {
+        const request = indexedDB.open('re1ite-lexistory-v1');
+        request.onupgradeneeded = () => request.transaction.abort();
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(new Error('此浏览器没有找到可导出的旧进度。'));
+        request.onblocked = () => reject(new Error('旧数据库暂时不可读，请关闭其他 LexiStory 标签页后再试。'));
+      });
+      try {
+        if (!db.objectStoreNames.contains('progress')) return null;
+        return await new Promise((resolve, reject) => {
+          const request = db.transaction('progress').objectStore('progress').get('snapshot');
+          request.onsuccess = () => resolve(request.result?.state);
+          request.onerror = () => reject(request.error);
+        });
+      } finally {
+        db.close();
+      }
+    }
+
+    document.querySelector('#export').addEventListener('click', async () => {
+      const result = document.querySelector('#result');
+      try {
+        const state = await readProgress();
+        if (state?.version !== 1) throw new Error('此浏览器没有找到可导出的旧进度。');
+        const data = JSON.stringify({ kind: 'lexistory-backup', version: 1, state });
+        const url = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
+        const download = document.createElement('a');
+        download.href = url;
+        download.download = 'lexistory-backup.json';
+        download.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        result.textContent = '备份已生成。可以到私有学习区导入。';
+      } catch (error) {
+        result.textContent = error?.message || '暂时无法导出旧进度。';
+      }
+    });
+  </script>
 </body>
 </html>
